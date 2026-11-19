@@ -1,3 +1,9 @@
+# 温馨提示
+这是本人的第一个项目，是上古时代拿哈基米-3.1-pro **网页版**许愿出来的（这算是白月光吗），后来断断续续修了一点bug，当时能跑就行，完全是ai泔水（下面那坨readme也是）。**不建议使用**，真要用建议回退到v2.2用硬编码的（虽然应该无人在意），web轮询会阻塞舵机导致开门有延迟，但懒得修了，反正在宿舍能跑就行。
+
+https://github.com/user-attachments/assets/5ae2be00-b4a0-4fa6-a821-b6f9368dcdd9
+
+
 # 🛡️ ESP32-S3-menjin
 
 ## 智能宿舍门禁系统 (Smart Dormitory Access Control)
